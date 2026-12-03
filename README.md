@@ -21,6 +21,9 @@ Neural Style Transfer (NST) refers to a class of software algorithms that manipu
 
 
 ## 🎯 Objective 
+
+<p align="center"><a href="https://github.com/shashvat-singham/neural-style-transfer"><img src="docs/demo/demo.gif" alt="Demo" width="880"></a><br><sub><a href="docs/demo/demo.mp4">Full-quality video (MP4)</a></sub></p>
+
 The main goal of this project is to explore Neural-style-transfer through implementation. We'll Implement a NST model using Tensorflow and keras, and at the end of the project we'll deploy it as a web app so that anyone can create stunning digital art which they could even sell as NFT's.
 
   - Learn to implement the foundational layers of CNNs (pooling, convolutions) and to stack them properly in a deep network to solve multi-class image classification problems.
